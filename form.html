@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <title>Форми</title>
+  <meta charset="UTF-8">
+</head>
+
+<body>
+<h1>Лабораторна робота №1</h1>
+<h2>Робота з формами</h2>
+<h2>Виконала студентка групи АнД-31 Березюк Вікторія</h2>
+<hr />
+<a href="index.html">Повернутись на головну сторінку </a>
+
+<h3>Завдання</h3>
+<p>Необхідно розробити форму для реєстрації учасника художнього форуму.
+   Необхідно заповнити наступні данні: </p>
+<ul>
+  <li>
+    дані про реєстрацію, включають логін, пароль, електрону адресу,
+    улюбленого художника (обирається зі списку);
+  </li>
+  <li>
+    особисті дані, включають улюблений колір, посилання на веб-
+    сторінку з власним портфоліо, улюблений жанр у живописі (обирається зі
+    списку),докладний опис власних художніх вподобань.
+  </li>
+</ul>
+<form action="" method="POST">
+  <fieldset>
+
+    <legend>Дані про реєстрацію</legend>
+    <label>Логін
+      <input name="login" type="text">
+    </label>
+
+    <label>Пароль
+      <input name="password" type="password">
+    </label>
+
+    <label>Електронна адреса
+      <input name="email" type="email">
+    </label>
+
+    <label>Улюблений художник
+      <select>
+        <option>Вінсент ван Гог</option>
+        <option>Пабло Пікассо</option>
+        <option>Леонардо да Вінчі</option>
+        <option>Клод Моне</option>
+        <option>Сальвадор Далі</option>
+        <option>Фріда Кало</option>
+        <option>Едвард Мунк</option>
+        <option>Енді Ворхол</option>
+        <option>Тарас Шевченко</option>
+        <option>Катерина Білокур</option>
+      </select>
+    </label>
+
+  </fieldset>
+
+  <fieldset>
+    <legend>Особисті дані</legend>
+
+    <label>Улюблений колір
+      <select name="favorite_color">
+        <option>Червоний</option>
+        <option>Оранжевий</option>
+        <option>Жовтий</option>
+        <option>Зелений</option>
+        <option>Блакитний</option>
+        <option>Синій</option>
+        <option>Фіолетовий</option>
+        <option>Рожевий</option>
+        <option>Чорний</option>
+        <option>Білий</option>
+        <option>Сірий</option>
+        <option>Коричневий</option>
+      </select>
+    </label>
+
+    <label>Покликання на власне портфоліо
+      <input name="portfolio" type="text">
+    </label>
+
+    <label>Улюблений жанр у живописі
+      <select>
+        <option>Портрет</option>
+        <option>Пейзаж</option>
+        <option>Натюрморт</option>
+        <option>Абстракція</option>
+        <option>Імпресіонізм</option>
+        <option>Експресіонізм</option>
+        <option>Реалізм</option>
+        <option>Сюрреалізм</option>
+        <option>Кубізм</option>
+        <option>Фентезі</option>
+        <option>Поп-арт</option>
+        <option>Романтизм</option>
+        <option>Бароко</option>
+        <option>Класицизм</option>
+        <option>Символізм</option>
+      </select>
+    </label>
+
+    <label>Опис власних художніх вподобань
+      <textarea rows="5" cols="30"></textarea>
+    </label>
+  </fieldset>
+
+  <button type="submit">Відправити форму</button>
+
+</form>
+</body>
+</html>
